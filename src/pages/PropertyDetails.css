@@ -1,0 +1,225 @@
+/* PROPERTY DETAILS PAGE */
+.property-details-page {
+  padding: 45px 8% 110px;
+  background: var(--color-ivory);
+}
+
+/* BREADCRUMBS */
+.property-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 45px;
+  font-size: 12px;
+  color: var(--color-stone);
+}
+
+.property-breadcrumbs a {
+  color: var(--color-stone);
+  transition: var(--transition);
+}
+
+.property-breadcrumbs a:hover {
+  color: var(--color-antique-gold);
+}
+
+.property-breadcrumbs span:last-child {
+  color: var(--color-obsidian);
+  font-weight: 600;
+}
+
+/* PROPERTY HEADING */
+.property-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.property-heading .property-type {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 13px;
+  background: rgba(185, 151, 101, 0.12);
+  color: var(--color-antique-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.property-heading h1 {
+  margin-bottom: 10px;
+  color: var(--color-obsidian);
+  font-family: var(--font-heading);
+  font-size: 42px;
+}
+
+.property-heading p {
+  color: var(--color-stone);
+  font-size: 14px;
+}
+
+.property-heading-price {
+  text-align: right;
+}
+
+.property-heading-price span {
+  color: var(--color-stone);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.property-heading-price h2 {
+  margin-top: 10px;
+  color: var(--color-antique-gold);
+  font-family: var(--font-primary);
+  font-size: 30px;
+}
+
+/* PROPERTY GALLERY */
+.property-gallery {
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--color-pure-white);
+}
+
+.property-gallery img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.property-gallery:hover img {
+  transform: scale(1.025);
+}
+
+/* LOWER PROPERTY LAYOUT */
+.property-lower-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr;
+  gap: 70px;
+  margin-top: 65px;
+  align-items: start;
+}
+
+/* PROPERTY OVERVIEW */
+.property-overview > span {
+  color: var(--color-antique-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.property-overview h2 {
+  margin: 18px 0;
+  color: var(--color-obsidian);
+  font-family: var(--font-heading);
+  font-size: 34px;
+}
+
+.property-overview > p {
+  max-width: 650px;
+  color: var(--color-stone);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* PROPERTY FEATURES */
+.property-details-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+  margin-top: 40px;
+  padding: 30px 0;
+  border-top: 1px solid rgba(48, 37, 31, 0.12);
+  border-bottom: 1px solid rgba(48, 37, 31, 0.12);
+}
+
+.property-details-features div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.property-details-features strong {
+  color: var(--color-obsidian);
+  font-family: var(--font-primary);
+  font-size: 25px;
+  text-transform: capitalize;
+}
+
+.property-details-features .type-property strong {
+  font-family: var(--font-heading);
+}
+
+.property-details-features span {
+  color: var(--color-stone);
+  font-size: 12px;
+}
+
+/* ENQUIRY CARD */
+.property-enquiry {
+  position: relative;
+  padding: 40px;
+  background: var(--color-pure-white);
+  border: 1px solid rgba(185, 151, 101, 0.2);
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(48, 37, 31, 0.06);
+  overflow: hidden;
+}
+
+.property-enquiry::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--color-antique-gold);
+}
+
+.property-enquiry > span {
+  color: var(--color-antique-gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+.property-enquiry h3 {
+  margin: 22px 0 15px;
+  color: var(--color-obsidian);
+  font-family: var(--font-heading);
+  font-size: 32px;
+}
+
+.property-enquiry p {
+  color: var(--color-stone);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* CONTACT AGENT BUTTON */
+.contact-agent-btn {
+  display: block;
+  margin-top: 28px;
+  padding: 16px 20px;
+  background: var(--color-obsidian);
+  color: var(--color-pure-white);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.contact-agent-btn:hover {
+  background: var(--color-antique-gold);
+  color: var(--color-obsidian);
+  transform: translateY(-3px);
+}

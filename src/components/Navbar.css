@@ -1,0 +1,126 @@
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  padding: 24px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-pure-white);
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.navbar-logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--color-obsidian);
+  transition: var(--transition);
+}
+
+.navbar-logo:hover {
+  color: var(--color-antique-gold);
+}
+
+/* =========================
+   NAVIGATION LINKS
+========================= */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.navbar-links a {
+  position: relative;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-charcoal);
+  transition: var(--transition);
+}
+
+/* NAV LINK UNDERLINE */
+
+.navbar-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  left: 0;
+  bottom: -3px;
+  background: var(--color-antique-gold);
+  transition: width 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.navbar-links a:hover {
+  color: var(--color-antique-gold);
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* ACTIVE LINK */
+
+.navbar-links a.active {
+  color: var(--color-antique-gold);
+}
+
+.navbar-links a.active::after {
+  width: 100%;
+}
+
+/* =========================
+   NAVBAR CTA
+========================= */
+
+.navbar-cta {
+  padding: 13px 23px;
+  background: var(--color-obsidian);
+  color: var(--color-pure-white);
+  font-size: 13px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.navbar-cta:hover {
+  background: var(--color-antique-gold);
+  color: var(--color-obsidian);
+  transform: translateY(-3px);
+}
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 42px;
+  height: 42px;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 100%;
+  height: 2px;
+  background: var(--color-obsidian);
+  transition: var(--transition);
+}
+
+.navbar-menu-cta {
+  display: none;
+}

@@ -1,0 +1,121 @@
+/* =========================
+   CUSTOM DROPDOWN
+========================= */
+
+.custom-dropdown {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.custom-dropdown label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-obsidian);
+}
+
+
+/* =========================
+   DROPDOWN TRIGGER
+========================= */
+
+.dropdown-trigger {
+  width: 100%;
+  padding: 10px 12px 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border: 1px solid rgba(48, 37, 31, 0.12);
+  border-radius: 6px;
+
+  background-color: var(--color-ivory);
+  color: var(--color-obsidian);
+
+  font-family: var(--font-primary);
+  font-size: 13px;
+  font-weight: 600;
+
+  outline: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.dropdown-trigger:hover,
+.dropdown-trigger:focus {
+  border-color: var(--color-antique-gold);
+  box-shadow: 0 0 0 3px rgba(185, 151, 101, 0.12);
+}
+
+
+/* =========================
+   DROPDOWN ARROW
+========================= */
+
+.arrow {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--color-antique-gold);
+  border-bottom: 2px solid var(--color-antique-gold);
+  transform: rotate(45deg);
+  transition: transform 0.3s ease;
+  margin-top: -4px;
+}
+
+.arrow.open {
+  transform: rotate(225deg);
+  margin-top: 4px;
+}
+
+
+/* =========================
+   DROPDOWN OPTIONS
+========================= */
+
+.dropdown-options {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 100%;
+  padding: 6px;
+
+  background: var(--color-pure-white);
+  border: 1px solid rgba(185, 151, 101, 0.3);
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(48, 37, 31, 0.12);
+
+  z-index: 10;
+}
+
+
+/* INDIVIDUAL OPTIONS */
+
+.dropdown-options button {
+  width: 100%;
+  padding: 12px;
+  display: block;
+
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-radius: 5px;
+
+  color: var(--color-charcoal);
+  font-family: var(--font-primary);
+  font-size: 13px;
+
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.dropdown-options button:hover {
+  background: rgba(185, 151, 101, 0.12);
+  color: var(--color-antique-gold);
+}
+
+.dropdown-options button.selected {
+  background: rgba(185, 151, 101, 0.15);
+  color: var(--color-antique-gold);
+  font-weight: 700;
+}

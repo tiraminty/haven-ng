@@ -1,0 +1,206 @@
+/* =========================
+   FOOTER BASE
+========================= */
+
+.footer {
+  padding: 70px 8% 25px;
+  background: var(--color-deep-espresso);
+  color: var(--color-pure-white);
+}
+
+
+/* =========================
+   FOOTER CTA
+========================= */
+
+.footer-cta {
+  padding: 70px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  margin-bottom: 60px;
+}
+
+.footer-cta > span {
+  display: block;
+  color: var(--color-antique-gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.footer-cta h2 {
+  color: var(--color-pure-white);
+  font-size: clamp(38px, 5vw, 65px);
+  margin-bottom: 25px;
+}
+
+.footer-cta h2 span {
+  color: var(--color-antique-gold);
+}
+
+.footer-cta a {
+  display: inline-block;
+  padding: 13px 26px;
+  background: var(--color-antique-gold);
+  color: var(--color-deep-espresso);
+  font-size: 13px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.footer-cta a:hover {
+  background: var(--color-pure-white);
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   FOOTER CONTENT LAYOUT
+========================= */
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  gap: 50px;
+  padding-bottom: 60px;
+}
+
+
+/* =========================
+   BRAND
+========================= */
+
+.footer-brand {
+  max-width: 300px;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: var(--color-pure-white);
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+  transition: var(--transition);
+}
+
+.footer-logo:hover {
+  color: var(--color-antique-gold);
+}
+
+.footer-brand p {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* =========================
+   FOOTER HEADINGS
+========================= */
+
+.footer-content h3 {
+  color: var(--color-pure-white);
+  font-family: var(--font-primary);
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+
+/* =========================
+   FOOTER LINKS
+========================= */
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-links a {
+  position: relative;
+  width: fit-content;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  transition: var(--transition);
+}
+
+.footer-links a::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-antique-gold);
+  transform: translateY(-50%) scale(0);
+  transition: var(--transition);
+}
+
+.footer-links a:hover,
+.footer-links a.active {
+  color: var(--color-antique-gold);
+}
+
+.footer-links a:hover::before,
+.footer-links a.active::before {
+  transform: translateY(-50%) scale(1);
+}
+
+
+/* =========================
+   EXPLORE
+========================= */
+
+.footer-explore {
+  gap: 14px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-contact h3 {
+  margin-bottom: 8px;
+}
+
+.footer-contact p {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  transition: var(--transition);
+}
+
+.footer-contact p:hover {
+  color: var(--color-antique-gold);
+}
+
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  gap: 20px;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
